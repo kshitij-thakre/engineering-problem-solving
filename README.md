@@ -86,6 +86,7 @@ We believe senior software engineers, platform architects, and systems developer
 | [1470-shuffle-the-array](https://github.com/kshitij-thakre/engineering-problem-solving/tree/master/1470-shuffle-the-array) |
 | [1920-build-array-from-permutation](https://github.com/kshitij-thakre/engineering-problem-solving/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/kshitij-thakre/engineering-problem-solving/tree/master/1929-concatenation-of-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/kshitij-thakre/engineering-problem-solving/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Simulation
 |  |
 | ------- |
@@ -96,6 +97,7 @@ We believe senior software engineers, platform architects, and systems developer
 | ------- |
 | [0027-remove-element](https://github.com/kshitij-thakre/engineering-problem-solving/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/kshitij-thakre/engineering-problem-solving/tree/master/0075-sort-colors) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/kshitij-thakre/engineering-problem-solving/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -111,4 +113,8 @@ We believe senior software engineers, platform architects, and systems developer
 | ------- |
 | [0175-combine-two-tables](https://github.com/kshitij-thakre/engineering-problem-solving/tree/master/0175-combine-two-tables) |
 | [0176-second-highest-salary](https://github.com/kshitij-thakre/engineering-problem-solving/tree/master/0176-second-highest-salary) |
+## String
+|  |
+| ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/kshitij-thakre/engineering-problem-solving/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 <!---LeetCode Topics End-->
